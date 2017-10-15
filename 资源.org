@@ -1,1 +1,20 @@
-[[https://www.kaggle.com/c/kkbox-music-recommendation-challenge/data][Kaggle 音乐推荐系统]]
+* Kaggle
+    - [[https://www.kaggle.com/c/kkbox-music-recommendation-challenge/data][WSDM - KKBox's Music Recommendation Challenge]]
+
+* GitHub
+    - [[https://github.com/grahamjenson/list_of_recommender_systems][List of Recommender Systems]]
+    - [[https://github.com/robi56/Deep-Learning-for-Recommendation-Systems][Deep-Learning-for-Recommendation-Systems]]
+    - [[https://github.com/shmsw25/amazon-recommender-system][recommender system of amazon product]]
+
+* 论文
+   - [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.434.9301&rep=rep1&type=pdf][The YouTube Video Recommendation System]]
+   - [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.423.3802&rep=rep1&type=pdf][Towards the Next Generation of Recommender Systems:A Survey of the State-of-the-Art and Possible Extensions ]]
+
+* 讨论
+   - [[https://www.zhihu.com/question/21251105][知乎-如何学习推荐系统？]]
+   - [[https://www.zhihu.com/question/26743347][知乎-网易云音乐的歌单推荐算法是怎样的？]]
+   - [[https://www.quora.com/How-does-the-Netflix-movie-recommendation-algorithm-work][How does the Netflix movie recommendation algorithm work?]]
+   - [[][]]
+
+* PPT
+   - [[https://www.slideshare.net/MrChrisJohnson/algorithmic-music-recommendations-at-spotify][Algorithmic Music Recommendations at Spotify]]
