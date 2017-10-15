@@ -14,7 +14,6 @@
    - [[https://www.zhihu.com/question/21251105][知乎-如何学习推荐系统？]]
    - [[https://www.zhihu.com/question/26743347][知乎-网易云音乐的歌单推荐算法是怎样的？]]
    - [[https://www.quora.com/How-does-the-Netflix-movie-recommendation-algorithm-work][How does the Netflix movie recommendation algorithm work?]]
-   - [[][]]
 
 * PPT
    - [[https://www.slideshare.net/MrChrisJohnson/algorithmic-music-recommendations-at-spotify][Algorithmic Music Recommendations at Spotify]]
