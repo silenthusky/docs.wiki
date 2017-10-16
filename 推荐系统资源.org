@@ -1,6 +1,8 @@
 * Kaggle
     - [[https://www.kaggle.com/c/kkbox-music-recommendation-challenge/data][WSDM - KKBox's Music Recommendation Challenge]]
-
+* Music Dataset
+    - [[https://github.com/mdeff/fma][FMA: A Dataset For Music Analysis]]
+    - [[https://labrosa.ee.columbia.edu/millionsong/][Million Song Dataset]]
 * GitHub
     - [[https://github.com/grahamjenson/list_of_recommender_systems][List of Recommender Systems]]
     - [[https://github.com/robi56/Deep-Learning-for-Recommendation-Systems][Deep-Learning-for-Recommendation-Systems]]
